@@ -748,8 +748,18 @@ footer p {
     object-fit: contain;
 }
 
+.author-sns img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+}
+
 .author-X:hover,
 .author-pixiv:hover {
+    opacity: .72;
+}
+
+.author-sns:hover {
     opacity: .72;
 }
 
@@ -762,6 +772,11 @@ footer p {
 .event-page h3 {
     border-bottom: 1px solid var(--gold);
     padding-bottom: 8px;
+}
+
+.event-page h3 small {
+    margin-left: .5em;
+    white-space: nowrap;
 }
 
 .event-page li {
